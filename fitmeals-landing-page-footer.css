@@ -1,0 +1,73 @@
+.footer{
+    grid-area: footer;
+    background-color: var(--strong-color-for-text);
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+    gap: 4vw;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+    
+}
+
+.contacts{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    
+}
+
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    
+}
+
+
+
+
+
+
+.contacts h2{
+    font-family: var(--header-font);
+    color: var(--white-text);
+    font-size: clamp(0.4rem, 3vw, 1.2rem );
+     text-shadow: 2px 3px 3px rgb(38, 56, 49);
+     white-space: nowrap;
+     
+}
+.contacts p{
+    font-family: var(--body-font);
+    color: var(--accent-color);
+    font-size: clamp(0.4rem, 3vw, 1rem );
+     text-shadow: 2px 3px 3px rgb(38, 56, 49);
+     white-space: nowrap;
+
+}
+
+
+.about h2{
+    font-family: var(--header-font);
+    color: var(--white-text);
+    font-size: clamp(0.4rem, 3vw, 1.2rem );
+     text-shadow: 2px 3px 3px rgb(38, 56, 49);
+     
+     
+}
+.about p{
+   font-family: var(--body-font);
+    color: var(--accent-color);
+    font-size: clamp(0.4rem, 3vw, 1rem);
+    text-shadow: 2px 3px 3px rgb(38, 56, 49);
+
+    line-height: 1.6;
+    max-width: 650px;
+     
+
+}
+

@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --header-font: "Poppins", sans-serif;
+    --body-font: "Inter", sans-serif;
+    --sub-text-font: "Lato", sans-serif;
+    --header-bg: #77bfa3;
+    --body-bg: #98c9a3;
+    --accent-color: #ff7f50;
+    --buttons-color: #13885b;
+    --strong-color-for-text:#0b5035;
+    --white-text: white;
+    --black-text: black;
+    --svg-fill-color: white;
+    --overlay-color:#0b5035;
+    --shadow-color:#588d79;
+}
+.darkmode{
+    --header-font: "Poppins", sans-serif;
+    --body-font: "Inter", sans-serif;
+    --sub-text-font: "Lato", sans-serif;
+
+    --header-bg: #1e2f2a;
+    --body-bg: #16221e;
+
+    --accent-color: #ff8f66;
+
+    --buttons-color: #1ea56d;
+
+    --strong-color-for-text: #0d3a2a;
+
+    --white-text: #f5f5f5;
+    --black-text: #0e0e0e;
+
+    --svg-fill-color: #f5f5f5;
+
+    --overlay-color: rgba(0,0,0,1);
+
+    --shadow-color:#000000;
+}
+body.darkmode .first {
+    color: var(--accent-color);
+}
+body.darkmode .order{
+    background-color: var(--accent-color);
+}
+body.darkmode .header-button{
+    background-color: var(--accent-color);
+}
+
+body.darkmode .darkmode-btn{
+    background-color: var(--accent-color);
+}
+body.darkmode .order:hover{
+    background-color: white;
+    color: black;
+}
+body.darkmode .darkmode-btn:hover{
+    background-color: white;
+    color: black;
+}
+
+body.darkmode .header-button:hover{
+    background-color: white;
+    color: black;
+}
+
+
+
+
+#sidebar-active, .open-sidebar-button, .close-sidebar-button{
+    display: none;
+}
+
+#sidebar-active:checked ~ #overlay{
+    background-color: var(--overlay-color);
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 9;
+    height: 100%;
+    width: 100%;
+    transition: 1s cubic-bezier(0.9, 0, 0.1, 1);
+}
+#sidebar-active:checked ~ header{
+    background-color: var(--overlay-color);
+    box-shadow: none;
+
+}
+#sidebar-active:checked ~ header .darkmode-btn{
+    display: none;
+}
+ body{
+  overflow-x: hidden;
+}
+
+
+
